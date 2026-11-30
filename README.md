@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kamranbaig5/"><img src="https://img.shields.io/badge/LinkedIn-kamranbaig5-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:kbmughal456@gmail.com"><img src="https://img.shields.io/badge/Email-kbmughal456%40gmail.com-1F6FEB?style=flat-square&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:kamranbaig2905@gmail.com"><img src="https://img.shields.io/badge/Email-kamranbaig2905%40gmail.com-1F6FEB?style=flat-square&logo=gmail&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Status-Working%20Remotely-2EA043?style=flat-square"/>
 </p>
 
@@ -85,5 +85,5 @@ I'm an **AI/ML Research Engineer** working remotely on applied machine learning 
 ---
 
 <p align="center">
-  <sub>Open to research collaborations and interesting ML problems. Reach out on <a href="https://www.linkedin.com/in/kamranbaig5/">LinkedIn</a> or by <a href="mailto:kbmughal456@gmail.com">email</a>.</sub>
+  <sub>Open to research collaborations and interesting ML problems. Reach out on <a href="https://www.linkedin.com/in/kamranbaig5/">LinkedIn</a> or by <a href="mailto:kamranbaig2905@gmail.com">email</a>.</sub>
 </p>
