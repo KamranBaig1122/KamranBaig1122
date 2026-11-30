@@ -14,7 +14,7 @@
 
 I'm an **AI/ML Research Engineer** working remotely on applied machine learning research. My work sits between research and engineering: I design and train models, then turn them into systems people can actually use.
 
-- **Currently:** AI/ML research (remote), plus building a **custom operating system** as a long-term systems project
+- **Currently:** AI/ML research (remote), plus building [**Control OS**](https://github.com/KamranBaig1122/Control-OS-Showcase), a custom embedded Linux operating system, as a long-term systems project
 - **Focus areas:** Computer Vision, LLM applications & RAG, audio classification
 - **Background:** BS Computer Science, with hands-on full-stack experience shipping production web apps
 
@@ -25,9 +25,9 @@ I'm an **AI/ML Research Engineer** working remotely on applied machine learning 
 | Project | Area | Status |
 |---|---|---|
 | **AI/ML Research** | Model research, experimentation and evaluation | Ongoing · Private |
-| **Custom Operating System** | Systems programming, OS internals | In development · Private |
+| **[Control OS](https://github.com/KamranBaig1122/Control-OS-Showcase)** | Custom embedded Linux OS built from the kernel up: kernel patches, init, supervisor, LVGL UI | In development · [Showcase](https://github.com/KamranBaig1122/Control-OS-Showcase) |
 
-<sub>These repositories are private. Happy to walk through the work on request.</sub>
+<sub>Source code for both is private. The OS has a public [showcase](https://github.com/KamranBaig1122/Control-OS-Showcase) with architecture, screenshots and engineering notes.</sub>
 
 ---
 
