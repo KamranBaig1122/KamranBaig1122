@@ -25,9 +25,10 @@ I'm an **AI/ML Research Engineer** working remotely on applied machine learning 
 | Project | Area | Status |
 |---|---|---|
 | **AI/ML Research** | Model research, experimentation and evaluation | Ongoing · Private |
+| **[ORVEX-Agent](https://github.com/KamranBaig1122/ORVEX-Agent-Showcase)** | Self-hosted autonomous AI development agent: plans tasks, writes code with an LLM, runs safety checks, then opens, merges and verifies pull requests | In development · [Showcase](https://github.com/KamranBaig1122/ORVEX-Agent-Showcase) |
 | **[Control OS](https://github.com/KamranBaig1122/Control-OS-Showcase)** | Custom embedded Linux OS built from the kernel up: kernel patches, init, supervisor, LVGL UI | In development · [Showcase](https://github.com/KamranBaig1122/Control-OS-Showcase) |
 
-<sub>Source code for both is private. The OS has a public [showcase](https://github.com/KamranBaig1122/Control-OS-Showcase) with architecture, screenshots and engineering notes.</sub>
+<sub>Source code for these projects is private. [ORVEX-Agent](https://github.com/KamranBaig1122/ORVEX-Agent-Showcase) and [Control OS](https://github.com/KamranBaig1122/Control-OS-Showcase) have public showcases with architecture and engineering notes.</sub>
 
 ---
 
@@ -36,10 +37,9 @@ I'm an **AI/ML Research Engineer** working remotely on applied machine learning 
 | Project | Description | Stack | Links |
 |---|---|---|---|
 | **AI Resume Analyzer** | Parses resumes and matches them against job requirements to automate candidate screening | NLP, Machine Learning | [Live](https://resumeanallyzerai.vercel.app/) |
-| **DMFT Detection System** | Detects decayed, missing and filled teeth in dental images to support automated diagnosis | YOLOv8, Faster R-CNN, PyTorch | — |
+| **DMFT Detection System** | Detects decayed, missing and filled teeth in dental images to support automated diagnosis | YOLOv10, YOLOv11, PyTorch | — |
 | **Engine Sound Detection** | Classifies engine audio in real time to flag abnormal sounds | YAMNet, TensorFlow | — |
 | **LLM Chatbot Systems** | Context-aware assistants built on retrieval-augmented generation | LLMs, RAG | — |
-| **Technovva E-commerce** | Full-stack store with a REST API and a PostgreSQL backend written with raw psycopg2 | Flask, PostgreSQL | [Live](https://technovvastore.vercel.app/) |
 
 ---
 
